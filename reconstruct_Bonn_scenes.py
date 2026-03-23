@@ -1,4 +1,11 @@
 #!/usr/bin/python
+"""
+@Acknowledgment: 
+A significant portion of the code in this file is originally authored by WildGS-SLAM. 
+Huge thanks to the author for their open-source contribution.
+Original Author's GitHub: https://github.com/GradientSpaces/WildGS-SLAM
+"""
+
 
 """
 Reconstruct Bonn RGB-D scenes into merged PLY point clouds.
